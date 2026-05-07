@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #E6F2F5; /* Azul Pastel */
+  color: #333333;
+}
+
+.container {
+  width: min(960px, 92%);
+  margin: 32px auto;
+}
+
+h1 {
+  margin-bottom: 24px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input,
+select,
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  background: #FADADD; /* Rosa Pastel */
+  color: #333333;
+  border: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #F3C6CB;
+}
+
+button.danger {
+  background: #ff9999;
+  color: #fff;
+}
+
+button.danger:hover {
+  background: #ff8080;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+/* Accordion e Listas */
+.list-container {
+  margin-top: 15px;
+}
+
+.accordion-item {
+  border: 1px solid #e2e8f0;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.accordion-header {
+  padding: 12px 16px;
+  background: #f8fafc;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.accordion-header:hover {
+  background: #f1f5f9;
+}
+
+.accordion-content {
+  padding: 16px;
+  display: none;
+  border-top: 1px solid #e2e8f0;
+}
+
+.accordion-content p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.accordion-content strong {
+  color: #475569;
+}
+
+/* Botões Inline */
+.inline-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.btn-small {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #cbd5e1;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.profile-data p {
+  margin: 8px 0;
+  font-size: 15px;
+}

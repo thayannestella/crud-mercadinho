@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD de Mercadinho</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#FADADD" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+</head>
+<body>
+  <div class="container">
+    <h1>CRUD de Mercadinho</h1>
+
+    <!-- VIEWS -->
+    
+    <!-- 1. Tela de Login / Cadastro -->
+    <div id="loginView" class="view">
+      <section class="card">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <input type="email" id="loginEmail" placeholder="Email (ex: admin@admin.com)" required />
+          <input type="password" id="loginPassword" placeholder="Senha" required />
+          <button type="submit">Entrar</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- 2. Tela Principal (Dashboard) -->
+    <div id="dashboardView" class="view hidden">
+      <section class="card">
+        <h2>Painel Principal</h2>
+        <div class="actions">
+          <button id="goUsersBtn">Gestão de Usuários</button>
+          <button id="goProductsBtn">Gestão de Produtos</button>
+          <button id="logoutBtn" class="danger">Sair</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Meu Perfil</h2>
+        <div id="profileContainer" class="profile-data">Carregando...</div>
+      </section>
+      
+      <section class="card">
+        <h2>Lista de Usuários</h2>
+        <div id="usersListContainer" class="list-container">Carregando...</div>
+      </section>
+    </div>
+
+    <!-- 3. Tela de Gestão de Usuários -->
+    <div id="usersView" class="view hidden">
+      <section class="card">
+        <h2>Gestão de Usuários</h2>
+        <div class="actions">
+          <button class="backToDashboardBtn">Voltar ao Painel</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Cadastro de Novo Usuário</h2>
+        <form id="registerForm">
+          <input type="text" id="registerName" placeholder="Nome" required />
+          <input type="email" id="registerEmail" placeholder="Email" required />
+          <input type="password" id="registerPassword" placeholder="Senha" required />
+          <select id="registerRole">
+            <option value="user">user</option>
+            <option value="admin">admin</option>
+          </select>
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Atualizar usuário</h2>
+        <form id="updateForm">
+          <input type="text" id="updateId" placeholder="ID do usuário" required />
+          <input type="text" id="updateName" placeholder="Novo nome" />
+          <input type="email" id="updateEmail" placeholder="Novo email" />
+          <select id="updateRole">
+            <option value="">Manter role atual</option>
+            <option value="user">user</option>
+            <option value="admin">admin</option>
+          </select>
+          <button type="submit">Atualizar Usuário</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Atualizar senha</h2>
+        <form id="passwordForm">
+          <input type="text" id="passwordId" placeholder="ID do usuário" required />
+          <input type="password" id="newPassword" placeholder="Nova senha" required />
+          <button type="submit">Alterar Senha</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Remover usuário</h2>
+        <form id="deleteForm">
+          <input type="text" id="deleteId" placeholder="ID do usuário" required />
+          <button type="submit" class="danger">Excluir Usuário</button>
+        </form>
+      </section>
+    </div>
+
+    <!-- 4. Tela de Gestão de Produtos -->
+    <div id="productsView" class="view hidden">
+      <section class="card">
+        <h2>Gestão de Produtos</h2>
+        <div class="actions">
+          <button class="backToDashboardBtn">Voltar ao Painel</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Produtos Cadastrados</h2>
+        <div id="productsListContainer" class="list-container">Nenhum produto cadastrado.</div>
+      </section>
+
+      <section class="card">
+        <h2>Criar Produto</h2>
+        <form id="createProductForm">
+          <input type="text" id="prodName" placeholder="Nome do Produto" required />
+          <input type="text" id="prodDesc" placeholder="Descrição" required />
+          <input type="number" id="prodPrice" placeholder="Preço" step="0.01" required />
+          <button type="submit">Criar Produto</button>
+        </form>
+      </section>
+
+      <section class="card" id="updateProductSection">
+        <h2>Atualizar Produto</h2>
+        <form id="updateProductForm">
+          <input type="text" id="updateProdId" placeholder="ID do Produto" required />
+          <input type="text" id="updateProdName" placeholder="Novo Nome" />
+          <input type="text" id="updateProdDesc" placeholder="Nova Descrição" />
+          <input type="number" id="updateProdPrice" placeholder="Novo Preço" step="0.01" />
+          <button type="submit">Atualizar Produto</button>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
